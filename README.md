@@ -8,12 +8,4 @@
 <p> <img src="https://img.shields.io/badge/HTML-F8BBD3?style=for-the-badge&logo=html5&logoColor=5B2A3F&labelColor=E88DB1" alt="HTML"> <img src="https://img.shields.io/badge/CSS-F8BBD3?style=for-the-badge&logo=css3&logoColor=5B2A3F&labelColor=E88DB1" alt="CSS"> <img src="https://img.shields.io/badge/JavaScript-F8BBD3?style=for-the-badge&logo=javascript&logoColor=5B2A3F&labelColor=E88DB1" alt="JavaScript"> <img src="https://img.shields.io/badge/C-F8BBD3?style=for-the-badge&logo=c&logoColor=5B2A3F&labelColor=E88DB1" alt="Linguagem C"> <img src="https://img.shields.io/badge/Git-F8BBD3?style=for-the-badge&logo=git&logoColor=5B2A3F&labelColor=E88DB1" alt="Git"> </p>
 📚 Projeto em destaque
 
-Loja de ebooks: site de uma loja de livros virtual, feito em grupo na faculdade com HTML, CSS e JavaScript.=css3&logoColor=5B2A3F&labelColor=E88DB1" alt="CSS">
-  <img src="https://img.shields.io/badge/JavaScript-F8BBD3?style=for-the-badge&logo=javascript&logoColor=5B2A3F&labelColor=E88DB1" alt="JavaScript">
-  <img src="https://img.shields.io/badge/C-F8BBD3?style=for-the-badge&logo=c&logoColor=5B2A3F&labelColor=E88DB1" alt="Linguagem C">
-  <img src="https://img.shields.io/badge/Git-F8BBD3?style=for-the-badge&logo=git&logoColor=5B2A3F&labelColor=E88DB1" alt="Git">
-</p>
-
-## 📚 Projeto em destaque
-
-**[Loja de ebooks](https://github.com/geoninnaA/loja-de-ebooks)**: site de uma loja de livros virtual, feito em grupo na faculdade com HTML, CSS e JavaScript.
+Loja de ebooks: site de uma loja de livros virtual, feito em grupo na faculdade com HTML, CSS e JavaScript.
