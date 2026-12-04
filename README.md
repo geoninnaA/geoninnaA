@@ -1,4 +1,4 @@
-<h1 align="center">🌸 Olá, eu sou a Geovanna! 🌸</h1> <p align="center"> Estudante de Ciência da Computação em busca de estágio em TI 💗 </p> <p align="center"> <a href="LINK-DO-PORTFOLIO"><img src="https://img.shields.io/badge/Meu%20portf%C3%B3lio-F8BBD3?style=for-the-badge&labelColor=E88DB1" alt="Meu portfólio"></a> <a href="https://www.linkedin.com/in/SEU-PERFIL"><img src="https://img.shields.io/badge/LinkedIn-F8BBD3?style=for-the-badge&labelColor=E88DB1" alt="LinkedIn"></a> </p>
+<h1 align="center">Olá, eu sou a Geovanna!</h1> <p align="center"> Estudante de Ciência da Computação em busca de estágio em TI 💗 </p> <p align="center"> <a href="LINK-DO-PORTFOLIO"><img src="https://img.shields.io/badge/Meu%20portf%C3%B3lio-F8BBD3?style=for-the-badge&labelColor=E88DB1" alt="Meu portfólio"></a> <a href="https://www.linkedin.com/in/SEU-PERFIL"><img src="https://img.shields.io/badge/LinkedIn-F8BBD3?style=for-the-badge&labelColor=E88DB1" alt="LinkedIn"></a> </p>
 🎀 Sobre mim
 🎓 Cursando Ciência da Computação (noturno) no CEUNSP
 💼 Experiência em rotinas administrativas e atendimento ao cliente
